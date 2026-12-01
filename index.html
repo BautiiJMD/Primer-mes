@@ -1,9 +1,11 @@
+
+  
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Para vos ❤️</title>
+<title>Para Mechi ❤️</title>
 
 <style>
 * {
@@ -12,240 +14,166 @@
 
 body {
   margin: 0;
+  padding: 25px 14px;
+  background: linear-gradient(135deg, #ffe0e9, #f8b8ca, #fff0f4);
   font-family: Georgia, serif;
-  background: #fff4f6;
-  color: #613846;
+  color: #713b50;
   text-align: center;
 }
 
-.portada {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 30px 20px;
-  background: linear-gradient(135deg, #ffe0e9, #fff5f0, #f8d5e4);
-}
-
-.corazon {
-  font-size: 65px;
-  animation: latido 1.5s infinite;
-}
-
-@keyframes latido {
-  50% { transform: scale(1.15); }
+.contenedor {
+  max-width: 700px;
+  margin: auto;
+  background: #fffafc;
+  padding: 25px 18px;
+  border-radius: 22px;
+  box-shadow: 0 5px 25px #b96b8550;
 }
 
 h1 {
-  font-size: 38px;
-  margin: 15px 0;
-}
-
-.subtitulo {
-  font-size: 18px;
-  max-width: 330px;
-  line-height: 1.7;
-}
-
-button {
-  background: #c85d7c;
-  color: white;
-  border: none;
-  border-radius: 30px;
-  padding: 15px 25px;
-  font-size: 17px;
-  margin-top: 25px;
-  cursor: pointer;
-}
-
-.seccion {
-  padding: 45px 22px;
+  color: #c34d78;
+  font-size: 36px;
 }
 
 h2 {
-  color: #b44c6c;
-  font-size: 28px;
+  color: #c34d78;
+  margin-top: 35px;
+}
+
+.corazon {
+  font-size: 38px;
+  margin: 15px;
+}
+
+.subtitulo {
+  font-style: italic;
+  color: #a66a80;
 }
 
 .carta {
-  background: white;
-  padding: 25px;
-  border-radius: 20px;
-  max-width: 500px;
-  margin: auto;
-  box-shadow: 0 5px 20px #e9bdcb;
-  font-size: 18px;
-  line-height: 1.9;
+  text-align: left;
   white-space: pre-line;
+  line-height: 1.9;
+  font-size: 16px;
+  padding: 22px;
+  background: #fff0f5;
+  border-radius: 15px;
 }
 
-.galeria {
+.fotos {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, 1fr);
   gap: 12px;
-  max-width: 500px;
-  margin: auto;
+  margin-top: 20px;
 }
 
-.foto {
-  background: #f5d5df;
-  border-radius: 16px;
-  overflow: hidden;
-  min-height: 180px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.foto img {
+.fotos img {
   width: 100%;
-  height: 100%;
-  min-height: 180px;
+  height: 220px;
   object-fit: cover;
+  border-radius: 15px;
 }
 
-.musica {
-  background: #ffe3eb;
-  border-radius: 20px;
-  padding: 20px;
-  max-width: 500px;
-  margin: auto;
+.spotify iframe {
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  margin-top: 12px;
 }
 
-.final {
-  background: #f5dce5;
-  padding: 45px 20px;
-  font-size: 20px;
+.separador {
+  color: #e69ab3;
+  font-size: 22px;
+  margin: 25px;
 }
 
 footer {
-  padding: 20px;
-  font-size: 14px;
-}
-
-#sorpresa {
-  display: none;
-}
-
-.flotante {
-  position: fixed;
-  bottom: 15px;
-  right: 15px;
-  pointer-events: none;
-  animation: subir 4s linear forwards;
-  font-size: 22px;
-}
-
-@keyframes subir {
-  from { transform: translateY(0); opacity: 1; }
-  to { transform: translateY(-100vh); opacity: 0; }
+  margin-top: 40px;
+  padding-bottom: 15px;
+  color: #c34d78;
+  line-height: 1.8;
 }
 </style>
 </head>
 
 <body>
 
-<section class="portada">
-  <div class="corazon">❤️</div>
-  <h1>Para vos, mi amor</h1>
-  <p class="subtitulo">
-    Hice esto especialmente para vos.
-    Porque hay cosas que quiero que sepas
-    y que nunca me voy a cansar de decirte.
-  </p>
+<div class="contenedor">
 
-  <button onclick="abrirSorpresa()">Abrí tu sorpresa 💌</button>
-</section>
+<div class="corazon">❤️</div>
 
-<div id="sorpresa">
+<h1>Para Mechi</h1>
 
-<section class="seccion">
-  <h2>Unas palabras para vos 💗</h2>
+<p class="subtitulo">
+Una historia que recién comienza...
+</p>
 
-  <div class="carta">
-    Mi amor:
+<div class="separador">♡ ♡ ♡</div>
 
-    Quería hacerte algo diferente,
-    algo que puedas guardar y volver a mirar
-    cada vez que quieras.
+<h2>Mi carta para vos 💌</h2>
 
-    Desde que llegaste a mi vida,
-    hay momentos que se volvieron más lindos
-    simplemente porque los comparto con vos.
+<div class="carta">Querida mechi:
 
-    Gracias por tus sonrisas,
-    por tus abrazos, por tu cariño
-    y por cada momento que vivimos juntos.
+Me dijiste que escribiera algo memorable, así que aquí está mi recuerdo de la primera vez que te vi.
 
-    Quiero seguir compartiendo momentos,
-    riéndonos, aprendiendo y creando
-    recuerdos hermosos con vos.
+La primera vez que te vi en pampa(con matias en 2024) me di cuenta que eras la chica que tanto me gustaba, la que vi en instagram, como no podía hacer nada me tuve que quedar mirando. Despues de eso te volví a ver en la iglesia en 2025 gracias a robador, vos estabas hermosa mientras yo estaba vestido re feo y me acuerdo que cuando te saludé me puse re nervioso, yo quería sentarme al lado tuyo pero bauti robador estaba ahí. Un día que no me olvido fue para tu cumpleaños que te regalaron un rosario bendecido. Fuiste a recibirlo toda hermosa como siempre y con esa sonrisa que tenías inolvidable mientras aplaudíamos jajajaja.
 
-    Te quiero muchísimo.
-    ❤️
-  </div>
-</section>
+En ese momento no tenía ni idea de que te convertirías en la persona más importante de mi vida. A veces no puedo creer lo afortunado que soy de que me eligieras. Hemos pasado por pocas cosas juntos, pero con el tiempo vamos a ir pasando mas cosas juntos gordi.
 
-<section class="seccion">
-  <h2>Nuestros recuerdos 📸</h2>
-  <p>Algunos de mis momentos favoritos son los que comparto con vos.</p>
+Ahora que tenes moto no vas a tener que pedirme que te vaya a buscar(espero que eso no pase porque me gusta cuando me abrazas en la moto jajajaja)
 
-  <div class="galeria">
-    <div class="foto">📷 Foto 1</div>
-    <div class="foto">📷 Foto 2</div>
-    <div class="foto">📷 Foto 3</div>
-    <div class="foto">📷 Foto 4</div>
-  </div>
-</section>
+Te amo, amor. Para siempre.
+— Bauti 💌
 
-<section class="seccion">
-  <h2>Una canción para nosotros 🎶</h2>
+(En esta nota me inspiré en un compartido tuyo de tiktok, que es de to all the boys:always and forever, es la tercera película de la trilogía)</div>
 
-  <div class="musica">
-    <p>Esta canción me hace pensar en vos ❤️</p>
+<div class="separador">♡ ♡ ♡</div>
 
-    <!-- Acá después ponemos tu playlist de Spotify -->
-    <p>🎵 Nuestra música 🎵</p>
-    <p>Después agregaremos la playlist de Spotify.</p>
-  </div>
-</section>
+<h2>Nuestros recuerdos 📸</h2>
 
-<section class="final">
-  <p>Si volviera a elegir...</p>
-  <h2>Te elegiría a vos ❤️</h2>
-  <p>Hoy, mañana y en cada momento lindo que nos quede por vivir.</p>
-</section>
+<p class="subtitulo">
+Cada foto, un recuerdo con vos.
+</p>
 
-<footer>
-  Hecho con mucho amor, especialmente para vos ❤️
-</footer>
+<div class="fotos">
+
+<!-- Cambiá estos nombres por los de tus fotos -->
+
+<img src="foto1.jpg" alt="Nuestro recuerdo 1">
+<img src="foto2.jpg" alt="Nuestro recuerdo 2">
+<img src="foto3.jpg" alt="Nuestro recuerdo 3">
+<img src="foto4.jpg" alt="Nuestro recuerdo 4">
 
 </div>
 
-<script>
-function abrirSorpresa() {
-  document.getElementById("sorpresa").style.display = "block";
-  document.getElementById("sorpresa").scrollIntoView({
-    behavior: "smooth"
-  });
+<div class="separador">♡ ♡ ♡</div>
 
-  for (let i = 0; i < 18; i++) {
-    crearCorazon();
-  }
-}
+<h2>Nuestra música 🎵</h2>
 
-function crearCorazon() {
-  const corazon = document.createElement("div");
-  corazon.className = "flotante";
-  corazon.innerHTML = ["❤️","💕","💗","💖","💘"][Math.floor(Math.random()*5)];
-  corazon.style.left = Math.random() * 100 + "vw";
-  corazon.style.bottom = "0";
-  document.body.appendChild(corazon);
+<p class="subtitulo">
+Canciones que me hacen pensar en vos ❤️
+</p>
 
-  setTimeout(() => corazon.remove(), 4000);
-}
-</script>
+<div class="spotify">
+
+<iframe
+src="https://open.spotify.com/embed/playlist/7eIWsVL6llb5t5olqHWpJQ?utm_source=generator"
+height="380"
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+loading="lazy">
+</iframe>
+
+</div>
+
+<footer>
+Hecho con mucho amor ❤️
+<br>
+Para vos, Mechi.
+<br>
+— Bauti
+</footer>
+
+</div>
 
 </body>
 </html>
