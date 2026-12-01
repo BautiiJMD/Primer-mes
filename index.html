@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para vos ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: #fff4f6;
+  color: #613846;
+  text-align: center;
+}
+
+.portada {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #ffe0e9, #fff5f0, #f8d5e4);
+}
+
+.corazon {
+  font-size: 65px;
+  animation: latido 1.5s infinite;
+}
+
+@keyframes latido {
+  50% { transform: scale(1.15); }
+}
+
+h1 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.subtitulo {
+  font-size: 18px;
+  max-width: 330px;
+  line-height: 1.7;
+}
+
+button {
+  background: #c85d7c;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 15px 25px;
+  font-size: 17px;
+  margin-top: 25px;
+  cursor: pointer;
+}
+
+.seccion {
+  padding: 45px 22px;
+}
+
+h2 {
+  color: #b44c6c;
+  font-size: 28px;
+}
+
+.carta {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  max-width: 500px;
+  margin: auto;
+  box-shadow: 0 5px 20px #e9bdcb;
+  font-size: 18px;
+  line-height: 1.9;
+  white-space: pre-line;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.foto {
+  background: #f5d5df;
+  border-radius: 16px;
+  overflow: hidden;
+  min-height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.foto img {
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  object-fit: cover;
+}
+
+.musica {
+  background: #ffe3eb;
+  border-radius: 20px;
+  padding: 20px;
+  max-width: 500px;
+  margin: auto;
+}
+
+.final {
+  background: #f5dce5;
+  padding: 45px 20px;
+  font-size: 20px;
+}
+
+footer {
+  padding: 20px;
+  font-size: 14px;
+}
+
+#sorpresa {
+  display: none;
+}
+
+.flotante {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  pointer-events: none;
+  animation: subir 4s linear forwards;
+  font-size: 22px;
+}
+
+@keyframes subir {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-100vh); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<section class="portada">
+  <div class="corazon">❤️</div>
+  <h1>Para vos, mi amor</h1>
+  <p class="subtitulo">
+    Hice esto especialmente para vos.
+    Porque hay cosas que quiero que sepas
+    y que nunca me voy a cansar de decirte.
+  </p>
+
+  <button onclick="abrirSorpresa()">Abrí tu sorpresa 💌</button>
+</section>
+
+<div id="sorpresa">
+
+<section class="seccion">
+  <h2>Unas palabras para vos 💗</h2>
+
+  <div class="carta">
+    Mi amor:
+
+    Quería hacerte algo diferente,
+    algo que puedas guardar y volver a mirar
+    cada vez que quieras.
+
+    Desde que llegaste a mi vida,
+    hay momentos que se volvieron más lindos
+    simplemente porque los comparto con vos.
+
+    Gracias por tus sonrisas,
+    por tus abrazos, por tu cariño
+    y por cada momento que vivimos juntos.
+
+    Quiero seguir compartiendo momentos,
+    riéndonos, aprendiendo y creando
+    recuerdos hermosos con vos.
+
+    Te quiero muchísimo.
+    ❤️
+  </div>
+</section>
+
+<section class="seccion">
+  <h2>Nuestros recuerdos 📸</h2>
+  <p>Algunos de mis momentos favoritos son los que comparto con vos.</p>
+
+  <div class="galeria">
+    <div class="foto">📷 Foto 1</div>
+    <div class="foto">📷 Foto 2</div>
+    <div class="foto">📷 Foto 3</div>
+    <div class="foto">📷 Foto 4</div>
+  </div>
+</section>
+
+<section class="seccion">
+  <h2>Una canción para nosotros 🎶</h2>
+
+  <div class="musica">
+    <p>Esta canción me hace pensar en vos ❤️</p>
+
+    <!-- Acá después ponemos tu playlist de Spotify -->
+    <p>🎵 Nuestra música 🎵</p>
+    <p>Después agregaremos la playlist de Spotify.</p>
+  </div>
+</section>
+
+<section class="final">
+  <p>Si volviera a elegir...</p>
+  <h2>Te elegiría a vos ❤️</h2>
+  <p>Hoy, mañana y en cada momento lindo que nos quede por vivir.</p>
+</section>
+
+<footer>
+  Hecho con mucho amor, especialmente para vos ❤️
+</footer>
+
+</div>
+
+<script>
+function abrirSorpresa() {
+  document.getElementById("sorpresa").style.display = "block";
+  document.getElementById("sorpresa").scrollIntoView({
+    behavior: "smooth"
+  });
+
+  for (let i = 0; i < 18; i++) {
+    crearCorazon();
+  }
+}
+
+function crearCorazon() {
+  const corazon = document.createElement("div");
+  corazon.className = "flotante";
+  corazon.innerHTML = ["❤️","💕","💗","💖","💘"][Math.floor(Math.random()*5)];
+  corazon.style.left = Math.random() * 100 + "vw";
+  corazon.style.bottom = "0";
+  document.body.appendChild(corazon);
+
+  setTimeout(() => corazon.remove(), 4000);
+}
+</script>
+
+</body>
+</html>
