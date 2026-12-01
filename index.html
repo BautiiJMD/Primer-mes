@@ -1,10 +1,10 @@
 
-  
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Para Mechi ❤️</title>
 
 <style>
@@ -14,7 +14,7 @@
 
 body {
   margin: 0;
-  padding: 25px 14px;
+  padding: 20px 12px;
   background: linear-gradient(135deg, #ffe0e9, #f8b8ca, #fff0f4);
   font-family: Georgia, serif;
   color: #713b50;
@@ -24,8 +24,8 @@ body {
 .contenedor {
   max-width: 700px;
   margin: auto;
-  background: #fffafc;
   padding: 25px 18px;
+  background: #fffafc;
   border-radius: 22px;
   box-shadow: 0 5px 25px #b96b8550;
 }
@@ -62,16 +62,18 @@ h2 {
 
 .fotos {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
   margin-top: 20px;
 }
 
 .fotos img {
+  display: block;
   width: 100%;
   height: 220px;
   object-fit: cover;
   border-radius: 15px;
+  background: #f8dce6;
 }
 
 .spotify iframe {
@@ -83,8 +85,8 @@ h2 {
 
 .separador {
   color: #e69ab3;
-  font-size: 22px;
-  margin: 25px;
+  font-size: 24px;
+  margin: 28px;
 }
 
 footer {
@@ -92,6 +94,12 @@ footer {
   padding-bottom: 15px;
   color: #c34d78;
   line-height: 1.8;
+}
+
+@media (max-width: 400px) {
+  .fotos img {
+    height: 160px;
+  }
 }
 </style>
 </head>
@@ -137,12 +145,13 @@ Cada foto, un recuerdo con vos.
 
 <div class="fotos">
 
-<!-- Cambiá estos nombres por los de tus fotos -->
+<img src="./IMG-20261025-WA0108.jpg" alt="Nuestro recuerdo 1">
 
-<img src="IMG-20261025-WA0108.jpg" alt="Nuestro recuerdo 1">
-<img src="IMG-20261129-WA0109.jpg" alt="Nuestro recuerdo 2">
-<img src="WA_1795374983272.jpeg" alt="Nuestro recuerdo 3">
-<img src="WA_1795997359057.jpeg" alt="Nuestro recuerdo 4">
+<img src="./IMG-20261129-WA0109.jpg" alt="Nuestro recuerdo 2">
+
+<img src="./WA_1795374983272.jpeg" alt="Nuestro recuerdo 3">
+
+<img src="./WA_1795997359057.jpeg" alt="Nuestro recuerdo 4">
 
 </div>
 
